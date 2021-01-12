@@ -1,1 +1,2 @@
-Welcome to the Maze_Solver wiki!
+# Welcome to the Maze_Solver wiki!
+
